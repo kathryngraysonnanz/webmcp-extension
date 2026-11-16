@@ -31,7 +31,8 @@ async function loadTools(){
 
         response.tools.forEach(tool => {
             const listItem = document.createElement("li");
-            const title = document.createElement("h3");
+            const title = document.createElement("a");
+            title.href = tool.url || "#";
             title.textContent = tool.title || tool.name;
 
             const description = document.createElement("p");
